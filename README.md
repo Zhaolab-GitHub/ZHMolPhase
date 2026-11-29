@@ -281,7 +281,11 @@ Detailed implementation settings, model hyperparameters, preprocessing choices, 
 
 Training and test datasets are provided in the `dataset/` directory.
 
-## 10. Contact
+## 10. Coarse-grained Molecular Dynamics Simulations
+
+The initial and final coordinates, simulation input files, and custom scripts for the coarse-grained molecular dynamics (CGMD) simulations of DDX4N1 WT and its charge-scrambled variant are provided in the [CGMD/](./CGMD/) directory. Detailed instructions for running simulations and reproducing the assembly analysis are available in the corresponding [README](./CGMD/README.md).
+
+## 11. Contact
 
 For questions or suggestions regarding ZHMolPhase, please contact:
 
