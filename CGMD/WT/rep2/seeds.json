@@ -1,0 +1,9 @@
+{
+  "system": "WT",
+  "replica": 2,
+  "geometry_seed": 20260815,
+  "base_conformation_seed": 20260813,
+  "simulation_integrator_seed": 20261815,
+  "paired_stochastic_seed": true,
+  "paired_with": "CS_rep2"
+}

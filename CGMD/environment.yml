@@ -1,0 +1,14 @@
+name: calvados
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.20
+  - openmm=8.2.0
+  - cudatoolkit=11.8.0
+  - git
+  - pip
+  - setuptools
+  - wheel
+  - wget
+  - pip:
+      - Pillow==12.3.0
