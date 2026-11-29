@@ -1,6 +1,6 @@
 # [ZHMolPhase](http://zhaoserver.com.cn/ZHMolPhase/ZHMolPhase.html)
 
-[![DOI](https://zenodo.org/badge/1139639845.svg)](https://doi.org/10.5281/zenodo.24640953)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640953.svg)](https://doi.org/10.5281/zenodo.24640953)
 
 ## 1. Overview of ZHMolPhase
 
